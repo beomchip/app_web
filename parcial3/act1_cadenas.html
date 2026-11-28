@@ -20,7 +20,7 @@
             "Hola jeje";
             let palabras = texto.split(" ");
             for (let i = 0; i < palabras.length; i++) {
-                palabras[i] = palabras[i].charAt(0).toUpperCase() + palabras[i].substring(1, palabras.length + 1);
+                palabras[i] = palabras[i].charAt(0).toUpperCase() + palabras[i].substring(1, palabras[i].length + 1);
             }
             alert(palabras + " ")
         }
